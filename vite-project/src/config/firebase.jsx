@@ -5,7 +5,7 @@ import { getAuth } from "firebase/auth";
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyABbbPCUuxDWguJ9x26pIdPeFOnguuFTTw",
+  apiKey: "",
   authDomain: "reactapp-auth-c1615.firebaseapp.com",
   projectId: "reactapp-auth-c1615",
   storageBucket: "reactapp-auth-c1615.firebasestorage.app",
@@ -18,6 +18,7 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 
 export {auth};
+
 
 
 
